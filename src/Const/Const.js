@@ -1,0 +1,1 @@
+export const url = "https://6993275d8f29113acd402959.mockapi.io/students/add";
