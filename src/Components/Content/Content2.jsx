@@ -2,7 +2,6 @@ import React, { useState, useEffect } from "react";
 import axios from "axios";
 import UserItem from "../UserItem/UserItem";
 import { Box, Button, TextField, Avatar } from "@mui/material";
-import { url } from "../../const/const";
 import Dialog from "@mui/material/Dialog";
 import DialogActions from "@mui/material/DialogActions";
 import DialogContent from "@mui/material/DialogContent";
@@ -10,6 +9,7 @@ import DialogContentText from "@mui/material/DialogContentText";
 import DialogTitle from "@mui/material/DialogTitle";
 import AddModal from "../../AddModal/AddModal";
 import EditModal from "../../EditModal/EditModal";
+import { url } from "../../Const/Const";
 
 export default function UserList() {
   const [users, setUsers] = useState([]);
